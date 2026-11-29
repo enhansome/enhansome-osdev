@@ -17,11 +17,11 @@
                 "id": 186746473,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-27T17:36:01Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-28T23:05:10Z",
+                "open_issues": 28,
                 "owner": "Limine-Bootloader",
                 "repo": "Limine",
-                "stars": 4000,
+                "stars": 4004,
                 "topics": [
                   "aarch64",
                   "arm",
@@ -161,10 +161,10 @@
                 "language": "C++",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-28T14:01:12Z",
-                "open_issues": 750,
+                "open_issues": 751,
                 "owner": "SerenityOS",
                 "repo": "serenity",
-                "stars": 34034,
+                "stars": 34046,
                 "topics": [
                   "browser",
                   "c-plus-plus",
@@ -193,7 +193,7 @@
                 "open_issues": 60,
                 "owner": "klange",
                 "repo": "toaruos",
-                "stars": 6863,
+                "stars": 6862,
                 "topics": [
                   "aarch64",
                   "armv8",
@@ -260,8 +260,8 @@
                 "id": 63081862,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T22:37:39Z",
-                "open_issues": 225,
+                "last_commit": "2026-11-29T11:36:56Z",
+                "open_issues": 223,
                 "owner": "managarm",
                 "repo": "managarm",
                 "stars": 2007,
@@ -687,7 +687,7 @@
                     "open_issues": 93,
                     "owner": "managarm",
                     "repo": "mlibc",
-                    "stars": 1157,
+                    "stars": 1158,
                     "topics": [
                       "c-library",
                       "cpp",
@@ -760,7 +760,7 @@
                 "open_issues": 129,
                 "owner": "cfenollosa",
                 "repo": "os-tutorial",
-                "stars": 30835,
+                "stars": 30837,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -806,10 +806,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2024-08-13T17:16:16Z",
-                "open_issues": 80,
+                "open_issues": 79,
                 "owner": "mit-pdos",
                 "repo": "xv6-public",
-                "stars": 9746,
+                "stars": 9747,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -936,11 +936,11 @@
                         "id": 80689539,
                         "language": "TeX",
                         "license": "CC-BY-4.0",
-                        "last_commit": "2026-11-27T17:27:39Z",
-                        "open_issues": 215,
+                        "last_commit": "2026-11-29T09:44:49Z",
+                        "open_issues": 204,
                         "owner": "riscv",
                         "repo": "riscv-isa-manual",
-                        "stars": 4903,
+                        "stars": 4905,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:21:18.229Z"
@@ -957,11 +957,11 @@
                         "id": 80689539,
                         "language": "TeX",
                         "license": "CC-BY-4.0",
-                        "last_commit": "2026-11-27T17:27:39Z",
-                        "open_issues": 215,
+                        "last_commit": "2026-11-29T09:44:49Z",
+                        "open_issues": 204,
                         "owner": "riscv",
                         "repo": "riscv-isa-manual",
-                        "stars": 4903,
+                        "stars": 4905,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:21:18.229Z"
@@ -991,7 +991,7 @@
                     "open_issues": 2,
                     "owner": "aidansteele",
                     "repo": "osx-abi-macho-file-format-reference",
-                    "stars": 883,
+                    "stars": 884,
                     "topics": [
                       "abi",
                       "apple",
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:03:36.746Z",
+    "last_updated": "2026-11-29T14:05:58.491Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of resources and projects for operating system development.",
