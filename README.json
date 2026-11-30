@@ -21,7 +21,7 @@
                 "open_issues": 28,
                 "owner": "Limine-Bootloader",
                 "repo": "Limine",
-                "stars": 4004,
+                "stars": 4009,
                 "topics": [
                   "aarch64",
                   "arm",
@@ -160,11 +160,11 @@
                 "id": 160083795,
                 "language": "C++",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-28T14:01:12Z",
-                "open_issues": 751,
+                "last_commit": "2026-11-30T09:38:42Z",
+                "open_issues": 750,
                 "owner": "SerenityOS",
                 "repo": "serenity",
-                "stars": 34046,
+                "stars": 34055,
                 "topics": [
                   "browser",
                   "c-plus-plus",
@@ -193,7 +193,7 @@
                 "open_issues": 60,
                 "owner": "klange",
                 "repo": "toaruos",
-                "stars": 6862,
+                "stars": 6863,
                 "topics": [
                   "aarch64",
                   "armv8",
@@ -234,7 +234,7 @@
                 "open_issues": 7,
                 "owner": "skift-org",
                 "repo": "skift",
-                "stars": 2993,
+                "stars": 2994,
                 "topics": [
                   "c-plus-plus",
                   "cpp",
@@ -260,11 +260,11 @@
                 "id": 63081862,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-29T11:36:56Z",
+                "last_commit": "2026-11-29T16:20:53Z",
                 "open_issues": 223,
                 "owner": "managarm",
                 "repo": "managarm",
-                "stars": 2007,
+                "stars": 2008,
                 "topics": [
                   "asynchronous-io",
                   "hacktoberfest",
@@ -350,7 +350,7 @@
                 "open_issues": 2,
                 "owner": "brutal-org",
                 "repo": "brutal",
-                "stars": 1110,
+                "stars": 1111,
                 "topics": [
                   "c",
                   "hobby-os",
@@ -616,7 +616,7 @@
                 "id": 79053795,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-04T21:19:41Z",
+                "last_commit": "2026-11-29T18:37:09Z",
                 "open_issues": 16,
                 "owner": "managarm",
                 "repo": "frigg",
@@ -683,8 +683,8 @@
                     "id": 63353495,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T12:18:27Z",
-                    "open_issues": 93,
+                    "last_commit": "2026-11-29T20:54:49Z",
+                    "open_issues": 92,
                     "owner": "managarm",
                     "repo": "mlibc",
                     "stars": 1158,
@@ -760,7 +760,7 @@
                 "open_issues": 129,
                 "owner": "cfenollosa",
                 "repo": "os-tutorial",
-                "stars": 30837,
+                "stars": 30838,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -809,7 +809,7 @@
                 "open_issues": 79,
                 "owner": "mit-pdos",
                 "repo": "xv6-public",
-                "stars": 9747,
+                "stars": 9749,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -830,7 +830,7 @@
                 "open_issues": 130,
                 "owner": "Stichting-MINIX-Research-Foundation",
                 "repo": "minix",
-                "stars": 3537,
+                "stars": 3538,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -940,7 +940,7 @@
                         "open_issues": 204,
                         "owner": "riscv",
                         "repo": "riscv-isa-manual",
-                        "stars": 4905,
+                        "stars": 4907,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:21:18.229Z"
@@ -961,7 +961,7 @@
                         "open_issues": 204,
                         "owner": "riscv",
                         "repo": "riscv-isa-manual",
-                        "stars": 4905,
+                        "stars": 4907,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:21:18.229Z"
@@ -1019,7 +1019,7 @@
                         "language": "Python",
                         "license": "CC-BY-4.0",
                         "last_commit": "2026-11-16T03:10:17Z",
-                        "open_issues": 95,
+                        "open_issues": 96,
                         "owner": "riscv-non-isa",
                         "repo": "riscv-elf-psabi-doc",
                         "stars": 862,
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:05:58.491Z",
+    "last_updated": "2026-11-30T16:46:41.043Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of resources and projects for operating system development.",
