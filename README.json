@@ -17,11 +17,11 @@
                 "id": 186746473,
                 "language": "C",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-28T23:05:10Z",
-                "open_issues": 28,
+                "last_commit": "2027-01-01T22:55:42Z",
+                "open_issues": 23,
                 "owner": "Limine-Bootloader",
                 "repo": "Limine",
-                "stars": 4017,
+                "stars": 4093,
                 "topics": [
                   "aarch64",
                   "arm",
@@ -90,7 +90,7 @@
                 "open_issues": 2,
                 "owner": "FlorenceOS",
                 "repo": "Sabaton",
-                "stars": 49,
+                "stars": 48,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -160,11 +160,11 @@
                 "id": 160083795,
                 "language": "C++",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-02T15:22:20Z",
-                "open_issues": 749,
+                "last_commit": "2027-01-01T17:31:20Z",
+                "open_issues": 765,
                 "owner": "SerenityOS",
                 "repo": "serenity",
-                "stars": 34061,
+                "stars": 34139,
                 "topics": [
                   "browser",
                   "c-plus-plus",
@@ -193,7 +193,7 @@
                 "open_issues": 60,
                 "owner": "klange",
                 "repo": "toaruos",
-                "stars": 6864,
+                "stars": 6868,
                 "topics": [
                   "aarch64",
                   "armv8",
@@ -224,17 +224,17 @@
               "description": "A hobby operating system built from scratch in modern C++. Featuring a reactive UI library and a strong emphasis on user experience. (skiftOS is currently being rewritten so a lot of things might not work)",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "🥑 A modern delightful operating system (mirror)",
                 "homepage": "https://codeberg.org/skift/os",
                 "id": 145472407,
                 "language": "C++",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-07-08T18:55:47Z",
+                "last_commit": "2026-12-12T10:44:45Z",
                 "open_issues": 7,
                 "owner": "skift-org",
                 "repo": "skift",
-                "stars": 2993,
+                "stars": 2992,
                 "topics": [
                   "c-plus-plus",
                   "cpp",
@@ -260,11 +260,11 @@
                 "id": 63081862,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-02T17:27:59Z",
-                "open_issues": 222,
+                "last_commit": "2027-01-01T22:27:56Z",
+                "open_issues": 231,
                 "owner": "managarm",
                 "repo": "managarm",
-                "stars": 2009,
+                "stars": 2022,
                 "topics": [
                   "asynchronous-io",
                   "hacktoberfest",
@@ -293,7 +293,7 @@
                 "open_issues": 15,
                 "owner": "LemonOSProject",
                 "repo": "LemonOS",
-                "stars": 1300,
+                "stars": 1301,
                 "topics": [
                   "c",
                   "cpp",
@@ -322,7 +322,7 @@
                 "open_issues": 28,
                 "owner": "Andy-Python-Programmer",
                 "repo": "aero",
-                "stars": 1254,
+                "stars": 1253,
                 "topics": [
                   "aero",
                   "hacktoberfest",
@@ -340,7 +340,7 @@
               "description": "An operating system inspired by brutalist design that combines the ideals of UNIX from the 1970s with modern technology and engineering",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "🏢 An operating system inspired by brutalist design that combines the ideals of UNIX from the 1970s with modern technology and engineering ",
                 "homepage": "https://brutal.smnx.sh/",
                 "id": 373449678,
@@ -350,7 +350,7 @@
                 "open_issues": 2,
                 "owner": "brutal-org",
                 "repo": "brutal",
-                "stars": 1111,
+                "stars": 1112,
                 "topics": [
                   "c",
                   "hobby-os",
@@ -379,7 +379,7 @@
                 "open_issues": 15,
                 "owner": "opuntiaOS-Project",
                 "repo": "opuntiaOS",
-                "stars": 661,
+                "stars": 663,
                 "topics": [
                   "hobby-kernel",
                   "hobby-os",
@@ -409,7 +409,7 @@
                 "open_issues": 9,
                 "owner": "byteduck",
                 "repo": "duckOS",
-                "stars": 648,
+                "stars": 647,
                 "topics": [
                   "aarch64",
                   "baremetal",
@@ -616,7 +616,7 @@
                 "id": 79053795,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-29T18:37:09Z",
+                "last_commit": "2026-12-09T20:53:24Z",
                 "open_issues": 16,
                 "owner": "managarm",
                 "repo": "frigg",
@@ -639,11 +639,11 @@
                 "id": 315421912,
                 "language": "C++",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-02-16T19:10:55Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-28T21:38:44Z",
+                "open_issues": 1,
                 "owner": "managarm",
                 "repo": "lil",
-                "stars": 54,
+                "stars": 57,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -683,11 +683,11 @@
                     "id": 63353495,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-12-02T22:25:29Z",
-                    "open_issues": 95,
+                    "last_commit": "2026-12-30T14:03:56Z",
+                    "open_issues": 102,
                     "owner": "managarm",
                     "repo": "mlibc",
-                    "stars": 1159,
+                    "stars": 1163,
                     "topics": [
                       "c-library",
                       "cpp",
@@ -757,10 +757,10 @@
                 "language": "C",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-02-04T09:33:56Z",
-                "open_issues": 129,
+                "open_issues": 128,
                 "owner": "cfenollosa",
                 "repo": "os-tutorial",
-                "stars": 30839,
+                "stars": 30865,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -781,7 +781,7 @@
                 "open_issues": 0,
                 "owner": "sypstraw",
                 "repo": "rpi4-osdev",
-                "stars": 3778,
+                "stars": 3776,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -809,7 +809,7 @@
                 "open_issues": 79,
                 "owner": "mit-pdos",
                 "repo": "xv6-public",
-                "stars": 9751,
+                "stars": 9789,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -827,10 +827,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2024-03-18T14:58:45Z",
-                "open_issues": 130,
+                "open_issues": 137,
                 "owner": "Stichting-MINIX-Research-Foundation",
                 "repo": "minix",
-                "stars": 3539,
+                "stars": 3550,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:21:18.229Z"
@@ -936,11 +936,11 @@
                         "id": 80689539,
                         "language": "TeX",
                         "license": "CC-BY-4.0",
-                        "last_commit": "2026-12-03T01:59:08Z",
-                        "open_issues": 205,
+                        "last_commit": "2026-12-31T01:49:30Z",
+                        "open_issues": 215,
                         "owner": "riscv",
                         "repo": "riscv-isa-manual",
-                        "stars": 4906,
+                        "stars": 4937,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:21:18.229Z"
@@ -957,11 +957,11 @@
                         "id": 80689539,
                         "language": "TeX",
                         "license": "CC-BY-4.0",
-                        "last_commit": "2026-12-03T01:59:08Z",
-                        "open_issues": 205,
+                        "last_commit": "2026-12-31T01:49:30Z",
+                        "open_issues": 215,
                         "owner": "riscv",
                         "repo": "riscv-isa-manual",
-                        "stars": 4906,
+                        "stars": 4937,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:21:18.229Z"
@@ -991,7 +991,7 @@
                     "open_issues": 2,
                     "owner": "aidansteele",
                     "repo": "osx-abi-macho-file-format-reference",
-                    "stars": 885,
+                    "stars": 887,
                     "topics": [
                       "abi",
                       "apple",
@@ -1018,11 +1018,11 @@
                         "id": 72778280,
                         "language": "Python",
                         "license": "CC-BY-4.0",
-                        "last_commit": "2026-12-02T15:03:03Z",
-                        "open_issues": 92,
+                        "last_commit": "2026-12-22T07:25:27Z",
+                        "open_issues": 91,
                         "owner": "riscv-non-isa",
                         "repo": "riscv-elf-psabi-doc",
-                        "stars": 863,
+                        "stars": 866,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T17:21:18.229Z"
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T04:49:12.680Z",
+    "last_updated": "2027-01-02T12:03:42.882Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of resources and projects for operating system development.",
@@ -1056,7 +1056,7 @@
       "open_issues": 5,
       "owner": "leap0x7b",
       "repo": "awesome-osdev",
-      "stars": 84,
+      "stars": 82,
       "topics": [
         "awesome-list",
         "osdev"
